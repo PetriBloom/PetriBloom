@@ -91,4 +91,6 @@ Mon profil, au format [JSON Resume](https://jsonresume.org), le même que celui 
 
 <sub>🔒 Dépôt privé.</sub>
 
-<p align="center"><sub>🎲 Toujours un jet de d20 avant un <code>git push --force</code>.</sub></p>
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Un d20 roule et s'arrête sur 20 : coup critique ! Une compétence de D&amp;D différente à chaque lancer."/>
+</p>

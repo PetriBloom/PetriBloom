@@ -18,7 +18,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jean-simon-barbeau-h3110-w0rld/"><img src="https://img.shields.io/badge/LinkedIn-2d353b?style=for-the-badge&logo=linkedin&logoColor=7fbbb3" alt="LinkedIn"/></a>
   <a href="mailto:jsbarbeau@icloud.com"><img src="https://img.shields.io/badge/Courriel-2d353b?style=for-the-badge&logo=icloud&logoColor=e67e80" alt="Courriel"/></a>
-  <a href="https://github.com/PetriBloom?tab=followers"><img src="https://img.shields.io/github/followers/PetriBloom?style=for-the-badge&logo=github&logoColor=d3c6aa&label=Suivre&color=a7c080&labelColor=2d353b" alt="Suivre"/></a>
 </p>
 
 Salut ! Moi, c'est Jean-Simon, programmeur dans les Laurentides. Le jour, je travaille sur le CRM de Be Well ; le soir, je bricole des apps Electron, un outil pour D&D et des pièces imprimées en 3D.

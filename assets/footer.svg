@@ -54,4 +54,48 @@
               <path d="M-43.3 -25 L0 -24 M-43.3 -25 L-27 19"/>
               <path d="M43.3 -25 L0 -24 M43.3 -25 L27 19"/>
               <path d="M-43.3 25 L-27 19 M43.3 25 L27 19"/>
-              <path d="M0 50
+              <path d="M0 50 L-27 19 M0 50 L27 19"/>
+            </g>
+            <!-- chiffres qui défilent pendant le roulement -->
+            <g text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="800" fill="#e69875">
+              <text x="0" y="11" opacity="1"><animate attributeName="opacity" values="1;0" keyTimes="0;0.05" calcMode="discrete" dur="6s" repeatCount="indefinite"/>7</text>
+              <text x="0" y="11" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.05;0.1" calcMode="discrete" dur="6s" repeatCount="indefinite"/>13</text>
+              <text x="0" y="11" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.1;0.15" calcMode="discrete" dur="6s" repeatCount="indefinite"/>4</text>
+              <text x="0" y="11" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.15;0.2" calcMode="discrete" dur="6s" repeatCount="indefinite"/>18</text>
+              <text x="0" y="11" opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.2;0.24" calcMode="discrete" dur="6s" repeatCount="indefinite"/>11</text>
+              <text x="0" y="11" opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;0.24" calcMode="discrete" dur="6s" repeatCount="indefinite"/>20</text>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- message -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.32;0.4;0.86;0.93;1" dur="6s" repeatCount="indefinite"/>
+      <text x="485" y="80" font-family="JetBrains Mono, Cascadia Code, Fira Code, Consolas, Menlo, monospace" font-size="30" font-weight="700" fill="#d3c6aa">Coup critique !</text>
+    </g>
+
+    <!-- phrase sous le titre : une compétence différente à chaque lancer (boucle de 108 s = 18 lancers) -->
+    <g font-family="JetBrains Mono, Cascadia Code, Fira Code, Consolas, Menlo, monospace" font-size="16" fill="#83c092">
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0178;0.0222;0.0478;0.0517;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Animal Handling</tspan> : Convaincre les bugs de se montrer.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0733;0.0778;0.1033;0.1072;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Deception</tspan> : Dire « ça marche sur ma machine » sans rougir.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1289;0.1333;0.1589;0.1628;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">History</tspan> : Retrouver le commit qui a tout cassé. C'était le mien.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1844;0.1889;0.2144;0.2183;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Survival</tspan> : Survivre au meeting de 2 h.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.24;0.2444;0.27;0.2739;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Arcana</tspan> : Comprendre le code de mon boss.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2956;0.3;0.3256;0.3294;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Stealth</tspan> : Pousser sur main sans que personne le remarque.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3511;0.3556;0.3811;0.385;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Medicine</tspan> : Guérir le projet avec un npm i.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4067;0.4111;0.4367;0.4406;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Sleight of Hand</tspan> : Corriger le bug avant que quelqu'un le voie.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4622;0.4667;0.4922;0.4961;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Insight</tspan> : Deviner ce que le client voulait vraiment.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5178;0.5222;0.5478;0.5517;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Intimidation</tspan> : Faire passer les tests juste en les regardant.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5733;0.5778;0.6033;0.6072;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Nature</tspan> : Identifier chaque espèce dans node_modules.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6289;0.6333;0.6589;0.6628;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Athletics</tspan> : Soulever un monolithe legacy à mains nues.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6844;0.6889;0.7144;0.7183;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Performance</tspan> : Faire une démo en direct sans que rien plante.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.74;0.7444;0.77;0.7739;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Acrobatics</tspan> : Esquiver un conflit de merge de 300 lignes.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.7956;0.8;0.8256;0.8294;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Religion</tspan> : Les dieux du déploiement ont répondu.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.8511;0.8556;0.8811;0.885;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Investigation</tspan> : Trouver le bug du premier coup.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.9067;0.9111;0.9367;0.9406;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Perception</tspan> : Repérer le point-virgule manquant.</text>
+      <text x="485" y="112" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.9622;0.9667;0.9922;0.9961;1" dur="108s" repeatCount="indefinite"/><tspan fill="#a7c080" font-weight="700">Persuasion</tspan> : Faire approuver la PR sans commentaire.</text>
+    </g>
+  </g>
+</svg>

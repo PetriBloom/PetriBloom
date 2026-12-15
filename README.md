@@ -77,7 +77,7 @@ Mon profil, au format [JSON Resume](https://jsonresume.org), le même que celui 
 
 <!-- Ajuste la liste : https://github.com/tandpfun/skill-icons#icons-list -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,electron,html,css,kotlin,swift,linux,ubuntu,bash,git,github,vscode&perline=7" alt="Technos"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,materialui,nodejs,electron,html,css,kotlin,swift,linux,ubuntu,bash,git,github,vscode&perline=7" alt="Technos"/>
 </p>
 
 ## 🗺️ Mes projets

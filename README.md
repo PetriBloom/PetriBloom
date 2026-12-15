@@ -91,10 +91,4 @@ Mon profil, au format [JSON Resume](https://jsonresume.org), le même que celui 
 
 <sub>🔒 Dépôt privé.</sub>
 
-## 📈 Mon activité
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PetriBloom&bg_color=2d353b&color=d3c6aa&title_color=a7c080&line=a7c080&point=e69875&area=true&area_color=a7c080&hide_border=true&radius=12&custom_title=Contributions%20des%2030%20derniers%20jours" alt="Graphique d'activité"/>
-</p>
-
 <p align="center"><sub>🎲 Toujours un jet de d20 avant un <code>git push --force</code>.</sub></p>

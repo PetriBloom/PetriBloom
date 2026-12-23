@@ -8,11 +8,15 @@
 -->
 
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Jean-Simon Barbeau : programmeur, apps Electron, D&amp;D, impression 3D"/>
+  <picture>
+    <img src="assets/banner.svg" width="100%" alt="Jean-Simon Barbeau : programmeur, apps Electron, D&amp;D, impression 3D"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Programmeur+chez+Be+Well;Apps+desktop+en+Electron;Apps+mobiles+en+Kotlin+et+Swift;Un+outil+pour+mes+campagnes+de+D%26D;Nouveau+terrain+de+jeu+%3A+l'impression+3D&font=JetBrains+Mono&center=true&width=620&height=45&color=A7C080&vCenter=true&pause=1200&size=20" alt="Intro animée"/>
+  <picture>
+    <img src="https://readme-typing-svg.demolab.com/?lines=Programmeur+chez+Be+Well;Apps+desktop+en+Electron;Apps+mobiles+en+Kotlin+et+Swift;Un+outil+pour+mes+campagnes+de+D%26D;Nouveau+terrain+de+jeu+%3A+l'impression+3D&font=JetBrains+Mono&center=true&width=620&height=45&color=A7C080&vCenter=true&pause=1200&size=20" alt="Intro animée"/>
+  </picture>
 </p>
 
 Salut ! Moi, c'est Jean-Simon, programmeur dans les Laurentides. Le jour, je travaille sur le CRM de Be Well ; le soir, je bricole des apps Electron, un outil pour D&D et des pièces imprimées en 3D.
@@ -65,14 +69,17 @@ Salut ! Moi, c'est Jean-Simon, programmeur dans les Laurentides. Le jour, je tra
   ]
 }
 ```
-
 ## 🧰 Ma boîte à outils
 
 <!-- Ajuste la liste : https://github.com/tandpfun/skill-icons#icons-list -->
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,materialui,nodejs,electron,html,css,kotlin,swift,linux,ubuntu,bash,git,github,vscode&perline=7" alt="Technos"/>
+  <picture>
+    <img src="https://skillicons.dev/icons?i=ts,js,react,materialui,nodejs,electron,html,css,kotlin,swift,linux,ubuntu,bash,git,github,vscode&perline=7" alt="Technos"/>
+  </picture>
 </p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Un d20 roule et s'arrête sur 20 : coup critique ! Une compétence de D&amp;D différente à chaque lancer."/>
+  <picture>
+    <img src="assets/footer.svg" width="100%" alt="Un d20 roule et s'arrête sur 20 : coup critique ! Une compétence de D&amp;D différente à chaque lancer."/>
+  </picture>
 </p>

@@ -80,17 +80,6 @@ Mon profil, au format [JSON Resume](https://jsonresume.org), le même que celui 
   <img src="https://skillicons.dev/icons?i=ts,js,react,materialui,nodejs,electron,html,css,kotlin,swift,linux,ubuntu,bash,git,github,vscode&perline=7" alt="Technos"/>
 </p>
 
-## 🗺️ Mes projets
-
-| | Projet | En bref | Stack | État |
-|:-:|---|---|---|:-:|
-| 🐉 | `dnd-5.5` 🔒 | Plateforme pour jouer plus facilement à D&D (règles 2024) entre amis | TypeScript | 🛠️ En cours |
-| 🧾 | `cv-maker` 🔒 | Outil pour créer des CV facilement | TypeScript | 🟢 Actif |
-| 🏋️ | `VIPWorldGym` 🔒 | Application qui simplifie l'accès des invités en leur évitant de remplir le formulaire | Kotlin · Swift | 🟡 Fonctionnel, plus maintenu |
-| 🖨️ | Impression 3D | Projets pour la maison, imprimés sur ma Elegoo Centauri Carbon 2 | — | 🧪 Débuts |
-
-<sub>🔒 Dépôt privé.</sub>
-
 <p align="center">
   <img src="assets/footer.svg" width="100%" alt="Un d20 roule et s'arrête sur 20 : coup critique ! Une compétence de D&amp;D différente à chaque lancer."/>
 </p>

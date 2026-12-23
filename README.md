@@ -24,8 +24,6 @@ Salut ! Moi, c'est Jean-Simon, programmeur dans les Laurentides. Le jour, je tra
 
 ## 🎲 Qui suis-je
 
-Mon profil, au format [JSON Resume](https://jsonresume.org), le même que celui de mon app de CV :
-
 ```json
 {
   "basics": {

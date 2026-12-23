@@ -15,11 +15,6 @@
   <img src="https://readme-typing-svg.demolab.com/?lines=Programmeur+chez+Be+Well;Apps+desktop+en+Electron;Apps+mobiles+en+Kotlin+et+Swift;Un+outil+pour+mes+campagnes+de+D%26D;Nouveau+terrain+de+jeu+%3A+l'impression+3D&font=JetBrains+Mono&center=true&width=620&height=45&color=A7C080&vCenter=true&pause=1200&size=20" alt="Intro animée"/>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jean-simon-barbeau-h3110-w0rld/"><img src="https://img.shields.io/badge/LinkedIn-2d353b?style=for-the-badge&logo=linkedin&logoColor=7fbbb3" alt="LinkedIn"/></a>
-  <a href="mailto:jsbarbeau@icloud.com"><img src="https://img.shields.io/badge/Courriel-2d353b?style=for-the-badge&logo=icloud&logoColor=e67e80" alt="Courriel"/></a>
-</p>
-
 Salut ! Moi, c'est Jean-Simon, programmeur dans les Laurentides. Le jour, je travaille sur le CRM de Be Well ; le soir, je bricole des apps Electron, un outil pour D&D et des pièces imprimées en 3D.
 
 ## 🎲 Qui suis-je
